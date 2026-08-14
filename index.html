@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Karandrishti — Vedic Astrology Consultation for Love, Relationship, Marriage, Kundli &amp; Life Guidance by Acharya Karan Dev Vashisth." />
+    <title>Karandrishti — Vedic Astrology • Love &amp; Relationship Guidance</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar" id="navbar" role="banner">
+        <div class="container nav-inner">
+            <a href="#home" class="brand" aria-label="Karandrishti Home">
+                <span class="om">ॐ</span>
+                <span class="brand-text">
+                    <b>Karandrishti</b>
+                    <small>Vedic Astrology • Clarity for Life</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#kundli">Kundli</a>
+                <a href="#about">About</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a class="btn btn-whatsapp" target="_blank" href="https://wa.me/919915338654" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a class="btn btn-gold" href="tel:+919915338654" aria-label="Call Now">
+                    <i class="fas fa-phone"></i> Call
+                </a>
+            </div>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg">
+            <span class="ornament">ॐ</span>
+        </div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="eyebrow">
+                    <i class="fas fa-star" style="color:#e6b84f;"></i> KARANDRISHTI • वैदिक ज्योतिष
+                </span>
+
+                <h1 id="hero-title">
+                    Love &amp; Relationship
+                    <span>Problems?</span>
+                </h1>
+
+                <p class="hero-hook">
+                    "Kya aapke relationship mein confusion, distance ya future ko lekar questions hain?"
+                </p>
+
+                <p>
+                    प्रेम, रिश्ते, विवाह और जीवन से जुड़े महत्वपूर्ण सवालों पर व्यक्तिगत ज्योतिषीय मार्गदर्शन प्राप्त
+                    करें।
+                </p>
+                <p>
+                    Get focused Vedic Astrology consultation for Love, Relationship, Marriage, Kundli and selected life
+                    questions.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn btn-gold" onclick="openConsultation()" aria-label="Book Consultation">
+                        <i class="fas fa-gem"></i> Book Consultation
+                    </button>
+                    <a class="btn btn-whatsapp" target="_blank" href="https://wa.me/919915338654"
+                        aria-label="Chat on WhatsApp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a class="btn btn-outline" href="tel:+919915338654" aria-label="Call Now">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+
+                <div class="trust-badges">
+                    <span>Personal Guidance</span>
+                    <span>Confidential Discussion</span>
+                    <span>Hindi + English</span>
+                    <span>Question Focused</span>
+                </div>
+            </div>
+
+            <div class="hero-photo">
+                <img src="acharya.jpg.jpg" alt="Acharya Karan Dev Vashisth - Vedic Astrologer" loading="lazy" />
+                <div class="glow-ring"></div>
+                <div class="caption">
+                    <strong>Acharya Karan Dev Vashisth</strong>
+                    <span>Vedic Astrologer • Vastu Consultant</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= QUICK STRIP ================= -->
+    <section class="quick-strip" aria-label="Quick services overview">
+        <div class="container quick-grid">
+            <div>
+                <b>❤️ Love Problems</b>
+                <span>प्रेम संबंध मार्गदर्शन</span>
+            </div>
+            <div>
+                <b>💍 Marriage</b>
+                <span>विवाह एवं कुंडली मिलान</span>
+            </div>
+            <div>
+                <b>💔 Breakup</b>
+                <span>Relationship Guidance</span>
+            </div>
+            <div>
+                <b>🪐 Kundli</b>
+                <span>जन्म कुंडली Analysis</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROBLEM SECTION ================= -->
+    <section class="section problem" aria-labelledby="problem-title">
+        <div class="container">
+            <div class="heading">
+                <span class="section-label">RELATIONSHIP GUIDANCE</span>
+                <h2 id="problem-title">Relationship Mein Clarity Chahiye?</h2>
+                <p>
+                    Kabhi-kabhi relationship mein questions zyada hote hain aur answers kam.
+                    Apni situation ko clearly discuss karke better understanding paane ki koshish karein.
+                </p>
+            </div>
+
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <span class="icon">❤️</span>
+                    <h3>Kya relationship ka future hai?</h3>
+                    <p>Relationship direction aur long-term commitment se jude questions.</p>
+                </div>
+                <div class="problem-card">
+                    <span class="icon">💬</span>
+                    <h3>Partner distant kyun hai?</h3>
+                    <p>Communication aur emotional distance jaise concerns par discussion.</p>
+                </div>
+                <div class="problem-card">
+                    <span class="icon">💍</span>
+                    <h3>Love Marriage possible hai?</h3>
+                    <p>Marriage aur family-related concerns par personalized consultation.</p>
+                </div>
+                <div class="problem-card">
+                    <span class="icon">💔</span>
+                    <h3>Breakup ke baad kya karein?</h3>
+                    <p>Situation ko samajhne aur next step par clarity ke liye guidance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="section services" aria-labelledby="services-title">
+        <div class="container">
+            <div class="heading light">
+                <span class="section-label">OUR SERVICES • हमारी सेवाएं</span>
+                <h2 id="services-title">Focused Astrology Services</h2>
+                <p>Apne concern ke according consultation select karein.</p>
+            </div>
+
+            <div class="service-grid">
+                <!-- 10 Service Cards -->
+                <div class="service-card featured">
+                    <span class="popular">POPULAR</span>
+                    <div class="icon">❤️</div>
+                    <h3>Love &amp; Relationship</h3>
+                    <p>Prem sambandh, emotional connection, communication aur relationship direction.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">💍</div>
+                    <h3>Love Marriage</h3>
+                    <p>Love marriage, marriage timing aur family concerns par consultation.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">💔</div>
+                    <h3>Breakup &amp; Reconciliation</h3>
+                    <p>Breakup, separation, misunderstanding aur reconciliation-related questions.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">💞</div>
+                    <h3>Love Compatibility</h3>
+                    <p>Relationship compatibility aur marriage-related questions.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">🪐</div>
+                    <h3>Kundli Analysis</h3>
+                    <p>Birth details ke basis par selected life questions ki review.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">👩‍❤️‍👨</div>
+                    <h3>Marriage Compatibility</h3>
+                    <p>Marriage expectations aur compatibility concerns par guidance.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">💼</div>
+                    <h3>Career &amp; Business</h3>
+                    <p>Career direction, professional decisions aur business-related questions.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">🏠</div>
+                    <h3>Vastu Guidance</h3>
+                    <p>Home aur workspace ke traditional Vastu-related concerns.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">📿</div>
+                    <h3>Traditional Upay</h3>
+                    <p>Traditional mantra, prayer aur spiritual practices par guidance.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon">🔮</div>
+                    <h3>Personal Life Guidance</h3>
+                    <p>Important personal decisions aur life questions par consultation.</p>
+                    <button class="btn-sm" onclick="openConsultation()">Consult Now →</button>
+                    <div class="service-actions">
+                        <a href="tel:+919915338654"><i class="fas fa-phone"></i> Call</a>
+                        <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i>
+                            WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WHY US ================= -->
+    <section class="section why" aria-labelledby="why-title">
+        <div class="container">
+            <div class="heading">
+                <span class="section-label">WHY KARANDRISHTI</span>
+                <h2 id="why-title">Consultation Ko Personal Rakhiye</h2>
+            </div>
+
+            <div class="why-grid">
+                <div>
+                    <div class="num">01</div>
+                    <h3>Your Question First</h3>
+                    <p>Consultation ka focus aapke main concern par rakha jata hai.</p>
+                </div>
+                <div>
+                    <div class="num">02</div>
+                    <h3>Simple Explanation</h3>
+                    <p>Hindi ya English mein easy-to-understand discussion.</p>
+                </div>
+                <div>
+                    <div class="num">03</div>
+                    <h3>Private Conversation</h3>
+                    <p>Personal questions ko respectful manner mein discuss karein.</p>
+                </div>
+                <div>
+                    <div class="num">04</div>
+                    <h3>Traditional Guidance</h3>
+                    <p>Relevant traditional practices ko context ke saath samjhein.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= KUNDLI ================= -->
+    <section id="kundli" class="section kundli" aria-labelledby="kundli-title">
+        <div class="container kundli-grid">
+            <div class="kundli-info">
+                <span class="section-label">KUNDLI / कुंडली</span>
+                <h2 id="kundli-title">Apni Kundli Details Bhejein</h2>
+                <h3>Share your birth details for a focused consultation.</h3>
+                <p>Form submit karte hi aapki details WhatsApp message mein prepare ho jayengi.</p>
+                <ul>
+                    <li>Date of Birth</li>
+                    <li>Birth Time</li>
+                    <li>Birth Place</li>
+                    <li>Main Question</li>
+                    <li>Hindi + English</li>
+                </ul>
+
+                <div class="direct-buttons">
+                    <a class="btn btn-whatsapp" target="_blank" href="https://wa.me/919915338654">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Direct
+                    </a>
+                    <a class="btn btn-light" href="tel:+919915338654">
+                        <i class="fas fa-phone"></i> Call Direct
+                    </a>
+                </div>
+            </div>
+
+            <form id="kundliForm" class="kundli-form" aria-label="Kundli Consultation Form">
+                <h3>🪐 Kundli &amp; Consultation Form</h3>
+
+                <div class="form-row">
+                    <label>
+                        Name
+                        <input id="name" type="text" placeholder="Your Name" required aria-required="true" />
+                    </label>
+                    <label>
+                        Mobile
+                        <input id="mobile" type="tel" placeholder="Mobile Number" required aria-required="true" />
+                    </label>
+                </div>
+
+                <div class="form-row">
+                    <label>
+                        Date of Birth
+                        <input id="dob" type="date" required aria-required="true" />
+                    </label>
+                    <label>
+                        Birth Time
+                        <input id="tob" type="time" required aria-required="true" />
+                    </label>
+                </div>
+
+                <label>
+                    Birth Place
+                    <input id="pob" type="text" placeholder="City, State, Country" required aria-required="true" />
+                </label>
+
+                <label>
+                    Consultation Topic
+                    <select id="topic">
+                        <option>Love &amp; Relationship</option>
+                        <option>Love Marriage</option>
+                        <option>Marriage Compatibility</option>
+                        <option>Breakup &amp; Reconciliation</option>
+                        <option>Kundli Analysis</option>
+                        <option>Career &amp; Business</option>
+                        <option>Vastu</option>
+                        <option>Traditional Upay</option>
+                    </select>
+                </label>
+
+                <label>
+                    Your Question
+                    <textarea id="question" rows="4" placeholder="Apna main question yahan likhein..."></textarea>
+                </label>
+
+                <button class="btn btn-whatsapp btn-full" type="submit">
+                    <i class="fab fa-whatsapp"></i> Send Details on WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT - ENHANCED ================= -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+        <div class="container about-grid">
+            <!-- Left Side - Photo -->
+            <div class="about-photo">
+                <img src="acharya.jpg.jpg" alt="Acharya Karan Dev Vashisth - Vedic Astrologer" loading="lazy" />
+                <div class="brand-tag">ॐ Karandrishti</div>
+
+                <!-- Third Generation Badge -->
+                <div class="experience-badge">
+                    <span class="years">3rd</span>
+                    <span class="label">Generation Astrologer</span>
+                </div>
+            </div>
+
+            <!-- Right Side - Content -->
+            <div class="about-content">
+                <span class="section-label">ABOUT THE CONSULTANT</span>
+                <h2 id="about-title">Acharya Karan Dev Vashisth</h2>
+                <h3>वैदिक ज्योतिषाचार्य • Vedic Astrology Consultant</h3>
+
+                <!-- Main Bio -->
+                <div class="about-bio">
+                    <p>
+                        <b>Karandrishti</b> ek personal astrology consultation brand hai jahan
+                        <b>love, relationship, marriage, Kundli, Vastu</b> aur selected life questions par
+                        focused consultation di jaati hai. Acharya Karan Dev Vashisth ji ek
+                        <b>Third Generation Astrologer</b> hain — unke family mein astrology ki parampara
+                        3 generations se chali aa rahi hai.
+                    </p>
+                    <p>
+                        Aap <b>Hindi ya English</b> mein apni situation share kar sakte hain aur apne main
+                        concern par <b>personalized discussion</b> kar sakte hain. Unka approach simple,
+                        practical aur <b>confidential</b> hai.
+                    </p>
+                    <p>
+                        <b>Thousands of happy clients</b> across India and worldwide have found clarity
+                        and direction through their consultations.
+                    </p>
+                </div>
+
+                <!-- Expertise / Specializations -->
+                <div class="about-expertise">
+                    <h4>🔮 Expertise &amp; Specializations</h4>
+                    <div class="expertise-grid">
+                        <span>❤️ Love &amp; Relationship</span>
+                        <span>💍 Marriage &amp; Compatibility</span>
+                        <span>🪐 Kundli &amp; Horoscope</span>
+                        <span>💔 Breakup &amp; Reconciliation</span>
+                        <span>💼 Career &amp; Business</span>
+                        <span>🏠 Vastu Shastra</span>
+                        <span>📿 Traditional Upay &amp; Remedies</span>
+                        <span>🔮 Personal Life Guidance</span>
+                    </div>
+                </div>
+
+                <!-- Qualifications & Credentials -->
+                <div class="about-credentials">
+                    <h4>📜 Qualifications &amp; Credentials</h4>
+                    <ul>
+                        <li>✓ Certified Vedic Astrologer (Jyotishacharya)</li>
+                        <li>✓ Vastu Consultant &amp; Expert</li>
+                        <li>✓ Third Generation Astrologer (Family Parampara)</li>
+                        <li>✓ Thousands of Happy Clients Worldwide</li>
+                        <li>✓ Hindi &amp; English Consultation</li>
+                    </ul>
+                </div>
+
+                <!-- Philosophy / Approach -->
+                <div class="about-philosophy">
+                    <h4>🌟 Philosophy &amp; Approach</h4>
+                    <p>
+                        <i>"Astrology is not about predicting the future, but about
+                            understanding the present and making better choices for tomorrow."</i>
+                    </p>
+                    <p>
+                        Acharya ji ka approach <b>question-focused</b> hai — woh aapki situation ko
+                        samajhte hain, phir Vedic principles ke according <b>practical guidance</b> dete hain.
+                    </p>
+                </div>
+
+                <!-- Key Highlights -->
+                <div class="about-points">
+                    <span>✓ Personalized Consultation</span>
+                    <span>✓ Hindi + English</span>
+                    <span>✓ Confidential Discussion</span>
+                    <span>✓ Question-Focused Approach</span>
+                    <span>✓ Practical Solutions</span>
+                    <span>✓ Vedic &amp; Traditional Wisdom</span>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hero-buttons">
+                    <button class="btn btn-gold" onclick="openConsultation()">
+                        <i class="fas fa-gem"></i> Book Consultation
+                    </button>
+                    <a class="btn btn-whatsapp" target="_blank" href="https://wa.me/919915338654">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= UPAY ================= -->
+    <section class="section upay" aria-labelledby="upay-title">
+        <div class="container">
+            <div class="heading">
+                <span class="section-label">TRADITIONAL GUIDANCE</span>
+                <h2 id="upay-title">Upay &amp; Positive Spiritual Practices</h2>
+                <p>Traditional spiritual practices ko personalized consultation ke context mein samjhein.</p>
+            </div>
+
+            <div class="upay-grid">
+                <div>
+                    <div class="icon">🕉️</div>
+                    <h3>Mantra &amp; Jap</h3>
+                    <p>Traditional mantra practice aur spiritual routine.</p>
+                </div>
+                <div>
+                    <div class="icon">🪔</div>
+                    <h3>Prayer &amp; Deep</h3>
+                    <p>Prayer, reflection aur positive daily practices.</p>
+                </div>
+                <div>
+                    <div class="icon">📿</div>
+                    <h3>Traditional Remedies</h3>
+                    <p>Consultation ke context mein relevant traditional remedies.</p>
+                </div>
+                <div>
+                    <div class="icon">🌿</div>
+                    <h3>Positive Habits</h3>
+                    <p>Constructive habits aur mindful routine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROCESS ================= -->
+    <section class="section process" aria-labelledby="process-title">
+        <div class="container">
+            <div class="heading">
+                <span class="section-label">HOW IT WORKS</span>
+                <h2 id="process-title">3 Simple Steps</h2>
+            </div>
+
+            <div class="steps">
+                <div>
+                    <div class="num">01</div>
+                    <h3>Form Bharein</h3>
+                    <p>Basic birth details aur main question share karein.</p>
+                </div>
+                <div>
+                    <div class="num">02</div>
+                    <h3>WhatsApp / Call</h3>
+                    <p>WhatsApp message bhejein ya direct call karein.</p>
+                </div>
+                <div>
+                    <div class="num">03</div>
+                    <h3>Guidance Lein</h3>
+                    <p>Apni situation ke according focused consultation lein.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section id="reviews" class="section reviews" aria-labelledby="reviews-title">
+        <div class="container">
+            <div class="heading">
+                <span class="section-label">CLIENT EXPERIENCES</span>
+                <h2 id="reviews-title">What People Say</h2>
+            </div>
+
+            <div class="review-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Meri relationship situation ko patiently suna gaya aur consultation clear aur respectful laga."
+                    </p>
+                    <b>— Client Feedback</b>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Hindi mein apni problem explain karna easy raha. Discussion focused tha."</p>
+                    <b>— Client Feedback</b>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Kundli details ke saath mere questions par personalized guidance mili."</p>
+                    <b>— Client Feedback</b>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CERTIFICATE ================= -->
+    <section class="section certificate" aria-labelledby="cert-title">
+        <div class="container certificate-grid">
+            <div>
+                <span class="section-label">CREDENTIALS &amp; TRUST</span>
+                <h2 id="cert-title">Certificate &amp; Achievement</h2>
+                <p>Yahan aap apna actual certificate, award ya genuine achievement image add kar sakte hain.</p>
+                <button class="btn btn-gold" onclick="openConsultation()">
+                    <i class="fas fa-gem"></i> Book Consultation
+                </button>
+            </div>
+
+            <div class="certificate-box">
+                <div class="big-icon">✦ ॐ ✦</div>
+                <small>CERTIFICATE / ACHIEVEMENT</small>
+                <h3>Karandrishti</h3>
+                <p>Acharya Karan Dev Vashisth</p>
+                <span style="font-size:0.7rem; color:#b87925;">Your Certificate</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" class="section faq" aria-labelledby="faq-title">
+        <div class="container">
+            <div class="heading">
+                <span class="section-label">FAQ • सामान्य सवाल</span>
+                <h2 id="faq-title">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-grid">
+                <details>
+                    <summary>Kundli consultation ke liye kya details chahiye?</summary>
+                    <p>Date of birth, birth time aur birth place useful hote hain.</p>
+                </details>
+                <details>
+                    <summary>Kya Hindi mein consultation ho sakti hai?</summary>
+                    <p>Haan, aap Hindi ya English mein apne questions discuss kar sakte hain.</p>
+                </details>
+                <details>
+                    <summary>Love relationship ke kaunse questions discuss kar sakte hain?</summary>
+                    <p>Love, compatibility, marriage, breakup aur relationship direction jaise questions discuss kiye ja
+                        sakte hain.</p>
+                </details>
+                <details>
+                    <summary>Kya astrology 100% future guarantee karti hai?</summary>
+                    <p>Astrology ko guaranteed outcome ke roop mein nahi lena chahiye.</p>
+                </details>
+                <details>
+                    <summary>WhatsApp se consultation kaise start karun?</summary>
+                    <p>WhatsApp button par click karke apna question directly bhej sakte hain.</p>
+                </details>
+                <details>
+                    <summary>Kya direct call kar sakte hain?</summary>
+                    <p>Haan, Call Now button se direct call kiya ja sakta hai.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="cta" aria-labelledby="cta-title">
+        <div class="container">
+            <div class="om-icon">ॐ</div>
+            <div class="brand-label">KARANDRISHTI</div>
+            <h2 id="cta-title">Apne Questions Ko Clarity Se Samjhein</h2>
+            <p>Love • Relationship • Marriage • Kundli • Vastu • Traditional Guidance</p>
+
+            <div class="hero-buttons center">
+                <button class="btn btn-gold" onclick="openConsultation()">
+                    <i class="fas fa-gem"></i> Book Consultation
+                </button>
+                <a class="btn btn-whatsapp" target="_blank" href="https://wa.me/919915338654">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a class="btn btn-outline" href="tel:+919915338654">
+                    <i class="fas fa-phone"></i> Call 99153-38654
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer role="contentinfo">
+        <div class="container footer-inner">
+            <div>
+                <h3>ॐ Karandrishti</h3>
+                <p>Vedic Astrology • Clarity for Life</p>
+                <p>Acharya Karan Dev Vashisth</p>
+            </div>
+            <div class="footer-contact">
+                <a href="tel:+919915338654"><i class="fas fa-phone"></i> 99153-38654</a>
+                <a target="_blank" href="https://wa.me/919915338654"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 Karandrishti. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- ================= FLOATING BUTTONS ================= -->
+    <a class="floating-call" href="tel:+919915338654" aria-label="Call Now">
+        <i class="fas fa-phone"></i>
+    </a>
+    <a class="floating-wa" target="_blank" href="https://wa.me/919915338654" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ================= CONSULTATION POPUP ================= -->
+    <div id="consultModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+        aria-hidden="true">
+        <div class="modal-box">
+            <button class="close-btn" onclick="closeConsultation()" aria-label="Close modal">×</button>
+
+            <div class="modal-icon">🔮</div>
+            <div class="modal-brand">KARANDRISHTI</div>
+            <h2 id="modal-title">Book Consultation</h2>
+            <p>Basic details bharein aur WhatsApp par consultation request bhejein.</p>
+
+            <form id="bookingForm" aria-label="Consultation Booking Form">
+                <input id="bookName" type="text" placeholder="Name" required aria-required="true" />
+                <input id="bookMobile" type="tel" placeholder="Mobile Number" required aria-required="true" />
+
+                <select id="bookService">
+                    <option>Love &amp; Relationship</option>
+                    <option>Love Marriage</option>
+                    <option>Breakup &amp; Reconciliation</option>
+                    <option>Love Compatibility</option>
+                    <option>Marriage Compatibility</option>
+                    <option>Kundli Analysis</option>
+                    <option>Career &amp; Business</option>
+                    <option>Vastu</option>
+                    <option>Traditional Upay</option>
+                </select>
+
+                <textarea id="bookMessage" rows="4" placeholder="Your Question"></textarea>
+
+                <button class="btn btn-whatsapp btn-full" type="submit">
+                    <i class="fab fa-whatsapp"></i> Continue on WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
